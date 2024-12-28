@@ -2,6 +2,8 @@
 
 [Visual Studio Code documentation](https://code.visualstudio.com/docs/?dv=osx)
 
+[GitHub Copilot documentation](https://docs.github.com/en/copilot)
+
 [Explore our in-depth technical guides and tutorials and learn about scaling apps, observability, DevOps and more](https://betterstack.com/community/guides/logging/)
 
 ***

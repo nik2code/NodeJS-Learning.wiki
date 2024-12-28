@@ -1,5 +1,7 @@
 ## Welcome to the NodeJS-Learning wiki!
 
+[Visual Studio Code documentation](https://code.visualstudio.com/docs/?dv=osx)
+
 [Explore our in-depth technical guides and tutorials and learn about scaling apps, observability, DevOps and more](https://betterstack.com/community/guides/logging/)
 
 ***
